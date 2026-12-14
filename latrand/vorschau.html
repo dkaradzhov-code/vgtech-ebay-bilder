@@ -68,6 +68,23 @@
 #lt .pane p{margin:0 0 12px}
 #lt #l1:checked~.p1,#lt #l2:checked~.p2,#lt #l3:checked~.p3,#lt #l4:checked~.p4,#lt #l5:checked~.p5{display:block}
 #lt #l1:checked+label,#lt #l2:checked+label,#lt #l3:checked+label,#lt #l4:checked+label,#lt #l5:checked+label{background:var(--blue);color:#fff;border-color:var(--blue)}
+/* Über uns */
+#lt .ab .lead{font-size:18px;font-weight:600;color:var(--dark);margin-bottom:10px}
+#lt .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:22px 0}
+#lt .facts div{background:#fff;border-radius:8px;padding:18px 14px;text-align:center;border-top:3px solid var(--blue);box-shadow:0 1px 6px rgba(0,0,0,.05)}
+#lt .facts svg{width:34px;height:34px;color:var(--blue);margin:0 auto 8px;display:block}
+#lt .facts b{display:block;font-size:16px;color:#111}
+#lt .facts span{font-size:13px;color:#555}
+#lt .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+#lt .two>div{background:#fff;border-radius:8px;padding:18px 20px}
+#lt .two h5{margin:0 0 10px;font-size:16px;color:var(--blue)}
+#lt .pane ul.ck{list-style:none;padding:0;margin:0}
+#lt .ck li{display:flex;gap:8px;align-items:flex-start;margin:6px 0}
+#lt .ck svg{flex:none;width:16px;height:16px;margin-top:3px;color:var(--blue)}
+#lt .cta{margin-top:18px;background:var(--blue);color:#fff;border-radius:8px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+#lt .cta p{flex:1 1 340px;margin:0}
+#lt .cta a{background:#fff;color:var(--dark);font-weight:600;padding:9px 18px;border-radius:20px;font-size:13px}
+#lt .cta a.alt{background:transparent;color:#fff;border:1px solid #fff}
 /* Fuß */
 #lt .foot{text-align:center;padding:34px 0 0;background:#fff}
 #lt .foot .logo{margin:0 auto 16px;width:260px}
@@ -86,6 +103,9 @@
  #lt .pane h4{display:block;margin:0 0 8px;font-size:16px;color:var(--blue)}
  #lt .pane ul{padding-left:22px}
  #lt .foot .logo{width:200px}
+ #lt .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ #lt .two{grid-template-columns:minmax(0,1fr)}
+ #lt .two>div,#lt .facts div{border:1px solid var(--line)}
 }
 </style>
 
@@ -135,14 +155,24 @@
 <div class="info"><div class="w"><div class="tabs">
  <input type="radio" name="ltt" id="l1" checked><label for="l1">Über uns</label><input type="radio" name="ltt" id="l2"><label for="l2">Zahlung</label><input type="radio" name="ltt" id="l3"><label for="l3">Versand</label><input type="radio" name="ltt" id="l4"><label for="l4">AGB</label><input type="radio" name="ltt" id="l5"><label for="l5">Rückgabe</label>
  <div class="pane p1"><h4>Über uns</h4>
-  <p>Willkommen bei <b>Latrand eBay Shop</b>, Ihrem zuverlässigen Partner für Elektroprodukte, Beleuchtung, Smart-Home-Lösungen und Zubehör.</p>
-  <p>Latrand ist seit über 10 Jahren erfolgreich im Online-Handel tätig und beliefert Kunden in Deutschland sowie in ganz Europa mit hochwertigen Produkten zu attraktiven Preisen.</p>
-  <p><b>Unser Sortiment umfasst:</b></p>
-  <ul><li>Elektroinstallationsmaterial</li><li>LED-Beleuchtung und Arbeitsleuchten</li><li>Steckdosen und Schalter</li><li>Smart-Home- und Energieprodukte</li><li>Werkzeuge und Zubehör</li><li>Produkte führender europäischer Marken</li></ul>
-  <p><b>Warum Kunden bei uns kaufen:</b></p>
-  <ul><li>Über 10 Jahre Erfahrung im E-Commerce</li><li>Schneller und zuverlässiger Versand</li><li>Professioneller Kundenservice</li><li>Große Auswahl hochwertiger Produkte</li><li>Faire Preise und sichere Bestellabwicklung</li></ul>
-  <p>Unsere Priorität ist Ihre Zufriedenheit. Deshalb legen wir großen Wert auf schnelle Kommunikation, zuverlässigen Service und hochwertige Produkte.</p>
-  <p>Vielen Dank für Ihr Vertrauen und viel Freude beim Einkaufen!</p>
+  <div class="ab">
+   <p class="lead">Willkommen bei <b>Latrand</b> – Ihrem Fachhändler für Elektroinstallation, Beleuchtung und Smart-Home-Zubehör.</p>
+   <p>Seit über 10 Jahren beliefern wir private Kunden, Handwerker und Unternehmen in Deutschland und ganz Europa. Wir setzen auf geprüfte Markenqualität, faire Preise und einen Service, bei dem Sie schnell eine Antwort bekommen – von echten Menschen, die ihre Produkte kennen.</p>
+   <div class="facts">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>10+ Jahre</b><span>Erfahrung im Online-Handel</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 6h13v10H1zM14 10h5l3 3v3h-8z"/><circle cx="5.5" cy="17.5" r="1.8"/><circle cx="18" cy="17.5" r="1.8"/></svg><b>Schneller Versand</b><span>Deutschland &amp; ganz Europa</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><b>Geprüfte Qualität</b><span>Marken führender EU-Hersteller</span></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><b>Persönlicher Service</b><span>Schnelle Antwort auf Ihre Fragen</span></div>
+   </div>
+   <div class="two">
+    <div><h5>Unser Sortiment</h5><ul class="ck">
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Unterputz- und Aufputz-Steckdosen &amp; Schalter</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Retro-Serie im klassischen Design</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Notbeleuchtung &amp; Fluchtwegleuchten</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>LED-Beleuchtung &amp; Arbeitsleuchten</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Mehrfachstecker, Adapter &amp; Verlängerungen</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Smart-Home- und Energieprodukte</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Werkzeuge &amp; Elektro-Zubehör</li></ul></div>
+    <div><h5>Darum kaufen Kunden bei uns</h5><ul class="ck">
+     <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Sorgfältig ausgewählte Markenprodukte mit CE-Kennzeichnung</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Schnelle Bearbeitung und sichere Verpackung</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Sendungsverfolgung bei den meisten Bestellungen</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>30 Tage Rückgabe</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Rechnung mit ausgewiesener MwSt.</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m5 12 5 5 9-10"/></svg>Sichere Bezahlung über eBay</li></ul></div>
+   </div>
+   <div class="cta"><p>Sie haben eine Frage zu einem Produkt oder suchen etwas Bestimmtes? Schreiben Sie uns – wir helfen gerne weiter.</p>
+    <a href="https://www.ebay.de/cnt/intermediatedFAQ?requested=latrans-net">Verkäufer kontaktieren</a><a class="alt" href="https://www.ebay.de/str/latrand">Alle Artikel im Shop</a></div>
+  </div>
  </div>
  <div class="pane p2"><h4>Zahlung</h4>
   <p>Wir bieten sichere und einfache Zahlungsmethoden über eBay an.</p>
