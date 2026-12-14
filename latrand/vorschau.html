@@ -1,0 +1,194 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LATRAND Vorschau</title></head><body style="margin:0"><!-- ==========================================================================
+  LATRAND eBay-Vorlage für Base.com (BaseLinker)  -  ohne JavaScript, ohne Frooition
+  Base füllt beim Einstellen automatisch aus:
+    3-Fach Steckdosenadapter Verteiler Multistecker Schuko, 3500W, 16A, Weiß Angebotstitel   https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/fkUAAOSwfABjlx4Y/$_57.JPG Hauptbild   <div class="gallery_image_0"><a href="#"><img src="https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/fkUAAOSwfABjlx4Y/$_57.JPG"></a></div><div class="gallery_image_1"><a href="#"><img src="https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/4skAAOSwIOtjlx4Y/$_57.JPG"></a></div> weitere Bilder
+    <p><b>Eigenschaften:</b></p><p>Produktname: 16A EU-Steckdosenadapter<br>Farbe: weiß<br>Menge: 1 PC<br>Eingangsspannung: 250 V Wechselstrom, 16 A, 50 Hz<br>Material: Feuerhemmendes ABS<br>Maximale Leistung: 3500W<br>Zustand: brandneu</p><p><b>Beschreibung:</b></p><ul><li>16A EU Steckdosenadapter aus feuerhemmendem ABS-Material, langlebig und zuverlässig.</li><li>1 bis 3 16A EU-Steckdosenadapter, einfach einstecken und loslegen.</li><li>Tragbare Steckdose für unterwegs und zu Hause.</li><li>LIEFERUMFANG: 1x Multistecker 3fach für Innenräume / weiß / bis max. 3500 Watt</li></ul><p><b>Paket enthalten:</b> 1 x 16A EU-Steckdosenadapter</p> Beschreibung     <ul><li><b>Marke:</b> Latrand</li><li><b>Farbe:</b> Weiß</li><li><b>Nennstrom:</b> 16 A</li><li><b>Spannung:</b> 250 V</li><li><b>Max. Leistung:</b> 3500 W</li></ul> Technische Daten (Parameter)
+  Logo: https://dkaradzhov-code.github.io/vgtech-ebay-bilder/latrand/logo.png
+  In Base unter Integrationen > eBay (Konto latrans-net) > Angebotsvorlagen einfügen.
+=========================================================================== -->
+<div id="lt">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+#lt{--blue:#10669f;--dark:#0b4a73;--line:#d9dee3;--soft:#f4f4f4;font:15px/1.6 'Montserrat',Arial,Helvetica,sans-serif;color:#222;background:#fff;max-width:100%;overflow:hidden}
+#lt *{box-sizing:border-box}
+#lt a{color:inherit;text-decoration:none}
+#lt img{max-width:100%;height:auto;display:block;border:0}
+#lt .w{max-width:1100px;margin:0 auto;padding:0 16px}
+/* Kopf */
+#lt .head .w{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px}
+#lt .logo{flex:none;width:230px}
+#lt .pay{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+#lt .pay span{border:1px solid var(--line);border-radius:4px;padding:3px 8px;font-size:12px;font-weight:700;color:var(--dark);background:#fff;white-space:nowrap}
+/* Vorteile */
+#lt .bar{background:var(--blue);color:#fff}
+#lt .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:12px 0}
+#lt .trust div{display:flex;gap:10px;align-items:center;font-size:13px;line-height:1.3}
+#lt .trust b{display:block;font-size:15px;font-weight:600}
+#lt .trust svg{flex:none;width:30px;height:30px}
+/* Kategorien */
+#lt .cats{border-bottom:1px solid var(--line);background:#fff}
+#lt .cats .w{display:flex;flex-wrap:wrap;justify-content:center;gap:2px}
+#lt .cats a{flex:none;padding:12px 16px;font-weight:600;font-size:14px;color:var(--dark);white-space:nowrap}
+#lt .cats a:hover{background:var(--soft);color:var(--blue)}
+/* Produkt */
+#lt .main{padding:26px 0 10px}
+#lt h1{margin:0 0 22px;font-size:26px;line-height:1.25;font-weight:600;text-align:center;color:#111}
+#lt .prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:start}
+#lt .big{border:1px solid var(--line);border-radius:8px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+#lt .big img{max-height:100%;width:auto;margin:auto}
+#lt .more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+#lt .more div{border:1px solid var(--line);border-radius:6px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff}
+#lt .more a{pointer-events:none;cursor:default;display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+#lt .more img{max-height:100%;width:auto}
+#lt .more .gallery_image_0{display:none}
+#lt .more:empty{display:none}
+#lt .box{border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:20px}
+#lt .box h3{margin:0;background:var(--blue);color:#fff;font-size:18px;font-weight:500;padding:12px 20px}
+#lt .box .in{padding:16px 20px}
+#lt .box:has(.dsc:empty),#lt .box:has(.params:empty){display:none}
+#lt .dsc ul{padding-left:20px;margin:8px 0}
+#lt .dsc li{margin:3px 0}
+#lt .params ul{list-style:none;padding:0;margin:0;font-size:14px}
+#lt .params li{padding:8px 10px;border-bottom:1px solid var(--line)}
+#lt .params li:nth-child(odd){background:#f8f9fb}
+#lt .params b,#lt .params strong{color:#555}
+/* Hilfreiche Links */
+#lt .help{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 26px;justify-content:center}
+#lt .help a{border:1px solid var(--line);border-radius:20px;padding:7px 16px;font-size:13px;font-weight:500;color:var(--dark)}
+#lt .help a:hover{border-color:var(--blue);background:var(--blue);color:#fff}
+/* Info-Reiter */
+#lt .info{background:var(--soft);padding:30px 0 34px}
+#lt .tabs{position:relative}
+#lt .tabs>input{position:absolute;opacity:0;pointer-events:none}
+#lt .tabs>label{display:inline-block;width:20%;text-align:center;padding:13px 6px;color:#222;font-size:17px;cursor:pointer;border-bottom:1px solid #bcbcbc;border-radius:8px 8px 0 0}
+#lt .tabs>label:hover{color:var(--blue)}
+#lt .pane{display:none;padding:22px 0 0;font-size:14px;font-weight:500}
+#lt .pane h4{display:none}
+#lt .pane ul{padding-left:40px}
+#lt .pane p{margin:0 0 12px}
+#lt #l1:checked~.p1,#lt #l2:checked~.p2,#lt #l3:checked~.p3,#lt #l4:checked~.p4,#lt #l5:checked~.p5{display:block}
+#lt #l1:checked+label,#lt #l2:checked+label,#lt #l3:checked+label,#lt #l4:checked+label,#lt #l5:checked+label{background:var(--blue);color:#fff;border-color:var(--blue)}
+/* Fuß */
+#lt .foot{text-align:center;padding:34px 0 0;background:#fff}
+#lt .foot .logo{margin:0 auto 16px;width:260px}
+#lt .foot .pay{justify-content:center;margin-bottom:28px}
+#lt .copy{border-top:1px solid var(--blue);padding:16px;font-size:14px;color:var(--blue)}
+/* Handy */
+@media (max-width:760px){
+ #lt .head .w{flex-direction:column;gap:10px}
+ #lt .pay{justify-content:center}
+ #lt .trust{grid-template-columns:minmax(0,1fr);gap:8px}
+ #lt .cats .w{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}
+ #lt h1{font-size:21px}
+ #lt .prod{grid-template-columns:minmax(0,1fr);gap:18px}
+ #lt .tabs>label{display:none}
+ #lt .pane{display:block!important;background:#fff;border-radius:8px;padding:14px;margin-bottom:10px}
+ #lt .pane h4{display:block;margin:0 0 8px;font-size:16px;color:var(--blue)}
+ #lt .pane ul{padding-left:22px}
+ #lt .foot .logo{width:200px}
+}
+</style>
+
+<div class="head"><div class="w">
+ <a class="logo" href="https://www.ebay.de/str/latrand"><img src="https://dkaradzhov-code.github.io/vgtech-ebay-bilder/latrand/logo.png" alt="LATRAND"></a>
+ <div class="pay"><span>VISA</span><span>Mastercard</span><span>AMEX</span><span>PayPal</span><span>Google Pay</span><span>Apple Pay</span></div>
+</div></div>
+
+<div class="bar"><div class="w"><div class="trust">
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M1 6h13v10H1zM14 10h5l3 3v3h-8z"/><circle cx="5.5" cy="17.5" r="1.8"/><circle cx="18" cy="17.5" r="1.8"/></svg><span><b>Schnelle Lieferung</b>Bundesweit innerhalb von 3-4 Werktagen</span></div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><circle cx="12" cy="9" r="6"/><path d="m9.5 9 1.8 1.8L14.8 7.3M8.5 14l-2 7 5.5-3 5.5 3-2-7"/></svg><span><b>Qualitätsprodukte</b>Wir garantieren Qualität</span></div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.5"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span><b>Langjährige Erfahrung</b>Über 10 Jahre im Online-Handel</span></div>
+</div></div></div>
+
+<div class="cats"><div class="w">
+ <a href="https://www.ebay.de/str/latrand">Alle Artikel</a>
+ <a href="https://www.ebay.de/sch/i.html?_ssn=latrans-net&amp;store_name=latrand&amp;store_cat=37532854017">Unterputz Steckdosen</a>
+ <a href="https://www.ebay.de/sch/i.html?_ssn=latrans-net&amp;store_name=latrand&amp;store_cat=37532856017">Aufputz Steckdosen &amp; Schalter</a>
+ <a href="https://www.ebay.de/sch/i.html?_ssn=latrans-net&amp;store_name=latrand&amp;store_cat=37532855017">Retro Serie</a>
+ <a href="https://www.ebay.de/sch/i.html?_ssn=latrans-net&amp;store_name=latrand&amp;store_cat=37532857017">Notbeleuchtung</a>
+ <a href="https://www.ebay.de/sch/i.html?_ssn=latrans-net&amp;store_name=latrand&amp;store_cat=1">Sonstige</a>
+</div></div>
+
+<div class="main"><div class="w">
+ <h1>3-Fach Steckdosenadapter Verteiler Multistecker Schuko, 3500W, 16A, Weiß</h1>
+ <div class="prod">
+  <div class="gal">
+   <div class="big"><img src="https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/fkUAAOSwfABjlx4Y/$_57.JPG" alt=""></div>
+   <div class="more"><div class="gallery_image_0"><a href="#"><img src="https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/fkUAAOSwfABjlx4Y/$_57.JPG"></a></div><div class="gallery_image_1"><a href="#"><img src="https://i.ebayimg.com/00/s/MTAwMFgxMDAw/z/4skAAOSwIOtjlx4Y/$_57.JPG"></a></div></div>
+  </div>
+  <div>
+   <div class="box"><h3>Artikelbeschreibung</h3>
+    <div class="in" vocab="https://schema.org/" typeof="Product"><span property="description"><div class="dsc"><p><b>Eigenschaften:</b></p><p>Produktname: 16A EU-Steckdosenadapter<br>Farbe: weiß<br>Menge: 1 PC<br>Eingangsspannung: 250 V Wechselstrom, 16 A, 50 Hz<br>Material: Feuerhemmendes ABS<br>Maximale Leistung: 3500W<br>Zustand: brandneu</p><p><b>Beschreibung:</b></p><ul><li>16A EU Steckdosenadapter aus feuerhemmendem ABS-Material, langlebig und zuverlässig.</li><li>1 bis 3 16A EU-Steckdosenadapter, einfach einstecken und loslegen.</li><li>Tragbare Steckdose für unterwegs und zu Hause.</li><li>LIEFERUMFANG: 1x Multistecker 3fach für Innenräume / weiß / bis max. 3500 Watt</li></ul><p><b>Paket enthalten:</b> 1 x 16A EU-Steckdosenadapter</p></div></span></div></div>
+   <div class="box"><h3>Technische Daten</h3>
+    <div class="in params"><ul><li><b>Marke:</b> Latrand</li><li><b>Farbe:</b> Weiß</li><li><b>Nennstrom:</b> 16 A</li><li><b>Spannung:</b> 250 V</li><li><b>Max. Leistung:</b> 3500 W</li></ul></div></div>
+  </div>
+ </div>
+ <div class="help">
+  <a href="https://www.ebay.de/str/latrand">Zum eBay-Shop</a>
+  <a href="https://my.ebay.de/ws/eBayISAPI.dll?AcceptSavedSeller&amp;linkname=includenewsletter&amp;sellerid=latrans-net">Verkäufer folgen</a>
+  <a href="https://www.ebay.de/fdbk/feedback_profile/latrans-net">Bewertungen ansehen</a>
+  <a href="https://www.ebay.de/cnt/intermediatedFAQ?requested=latrans-net">Verkäufer kontaktieren</a>
+  <a href="https://www.ebay.de/str/latrand?_tab=about">Über uns</a>
+ </div>
+</div></div>
+
+<div class="info"><div class="w"><div class="tabs">
+ <input type="radio" name="ltt" id="l1" checked><label for="l1">Über uns</label><input type="radio" name="ltt" id="l2"><label for="l2">Zahlung</label><input type="radio" name="ltt" id="l3"><label for="l3">Versand</label><input type="radio" name="ltt" id="l4"><label for="l4">AGB</label><input type="radio" name="ltt" id="l5"><label for="l5">Rückgabe</label>
+ <div class="pane p1"><h4>Über uns</h4>
+  <p>Willkommen bei <b>Latrand eBay Shop</b>, Ihrem zuverlässigen Partner für Elektroprodukte, Beleuchtung, Smart-Home-Lösungen und Zubehör.</p>
+  <p>Latrand ist seit über 10 Jahren erfolgreich im Online-Handel tätig und beliefert Kunden in Deutschland sowie in ganz Europa mit hochwertigen Produkten zu attraktiven Preisen.</p>
+  <p><b>Unser Sortiment umfasst:</b></p>
+  <ul><li>Elektroinstallationsmaterial</li><li>LED-Beleuchtung und Arbeitsleuchten</li><li>Steckdosen und Schalter</li><li>Smart-Home- und Energieprodukte</li><li>Werkzeuge und Zubehör</li><li>Produkte führender europäischer Marken</li></ul>
+  <p><b>Warum Kunden bei uns kaufen:</b></p>
+  <ul><li>Über 10 Jahre Erfahrung im E-Commerce</li><li>Schneller und zuverlässiger Versand</li><li>Professioneller Kundenservice</li><li>Große Auswahl hochwertiger Produkte</li><li>Faire Preise und sichere Bestellabwicklung</li></ul>
+  <p>Unsere Priorität ist Ihre Zufriedenheit. Deshalb legen wir großen Wert auf schnelle Kommunikation, zuverlässigen Service und hochwertige Produkte.</p>
+  <p>Vielen Dank für Ihr Vertrauen und viel Freude beim Einkaufen!</p>
+ </div>
+ <div class="pane p2"><h4>Zahlung</h4>
+  <p>Wir bieten sichere und einfache Zahlungsmethoden über eBay an.</p>
+  <p><b>Akzeptierte Zahlungsmethoden:</b></p>
+  <ul><li>PayPal</li><li>Kreditkarte</li><li>Debitkarte</li><li>Google Pay</li><li>Apple Pay</li><li>Klarna (falls verfügbar)</li><li>Weitere von eBay unterstützte Zahlungsarten</li></ul>
+  <p>Alle Zahlungen werden sicher über das eBay-Zahlungssystem abgewickelt.</p>
+  <p><b>Wichtige Hinweise:</b></p>
+  <ul><li>Der Versand erfolgt nach bestätigtem Zahlungseingang.</li><li>Alle Preise enthalten die gesetzliche Mehrwertsteuer, sofern anwendbar.</li><li>Sie erhalten eine ordnungsgemäße Rechnung.</li></ul>
+ </div>
+ <div class="pane p3"><h4>Versand</h4>
+  <p>Wir versenden schnell und zuverlässig innerhalb Deutschlands und Europas.</p>
+  <p><b>Unsere Vorteile:</b></p>
+  <ul><li>Schnelle Bearbeitung und Versand</li><li>Sichere Verpackung</li><li>Versand mit zuverlässigen Paketdiensten</li><li>Sendungsverfolgung bei den meisten Bestellungen</li></ul>
+  <p><b>Lieferzeiten:</b> Die voraussichtliche Lieferzeit finden Sie direkt im jeweiligen Angebot.</p>
+  <p><b>Bitte beachten Sie:</b></p>
+  <ul><li>Versand nur an die bei eBay angegebene Lieferadresse</li><li>Bitte prüfen Sie Ihre Adressdaten sorgfältig</li><li>Kein Versand an Sonn- und Feiertagen</li></ul>
+  <p>Bei Fragen zum Versand stehen wir Ihnen gerne zur Verfügung.</p>
+ </div>
+ <div class="pane p4"><h4>Allgemeine Geschäftsbedingungen</h4>
+  <p><b>Geltungsbereich:</b> Diese Allgemeinen Geschäftsbedingungen gelten für alle Bestellungen über unseren eBay-Shop.</p>
+  <p><b>Vertragspartner:</b> Vertragspartner ist Latrand.</p>
+  <p><b>Preise:</b> Alle Preise verstehen sich inklusive gesetzlicher Mehrwertsteuer, sofern anwendbar.</p>
+  <p><b>Vertragsschluss:</b> Mit dem Kauf eines Artikels über eBay kommt ein verbindlicher Kaufvertrag zustande.</p>
+  <p><b>Lieferung:</b> Die Lieferung erfolgt an die vom Käufer angegebene Lieferadresse.</p>
+  <p><b>Eigentumsvorbehalt:</b> Die Ware bleibt bis zur vollständigen Bezahlung unser Eigentum.</p>
+  <p><b>Gewährleistung:</b> Es gelten die gesetzlichen Gewährleistungsrechte.</p>
+  <p><b>Haftung:</b> Für Schäden durch unsachgemäße Verwendung der Produkte übernehmen wir keine Haftung.</p>
+  <p><b>Datenschutz:</b> Personenbezogene Daten werden vertraulich und gemäß den gesetzlichen Datenschutzbestimmungen behandelt.</p>
+  <p><b>Schlussbestimmungen:</b> Sollten einzelne Bestimmungen unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt.</p>
+ </div>
+ <div class="pane p5"><h4>Rückgabe</h4>
+  <p>Ihre Zufriedenheit ist uns wichtig. Sie können Artikel innerhalb von 30 Tagen nach Erhalt zurückgeben.</p>
+  <p><b>Rückgabebedingungen:</b></p>
+  <ul><li>Artikel muss unbenutzt und im Originalzustand sein</li><li>Originalverpackung und Zubehör müssen vollständig vorhanden sein</li><li>Keine Beschädigungen oder Gebrauchsspuren</li></ul>
+  <p><b>Hinweise:</b></p>
+  <ul><li>Sonderanfertigungen können von der Rückgabe ausgeschlossen sein</li><li>Rücksendekosten trägt der Käufer, sofern nicht anders angegeben</li><li>Rückerstattung erfolgt nach Prüfung der Ware</li></ul>
+  <p>Bitte kontaktieren Sie uns vor einer Rücksendung, damit wir Ihnen schnell helfen können.</p>
+ </div>
+</div></div></div>
+
+<div class="foot">
+ <div class="w">
+  <img class="logo" src="https://dkaradzhov-code.github.io/vgtech-ebay-bilder/latrand/logo.png" alt="LATRAND">
+  <div class="pay"><span>AMEX</span><span>Google Pay</span><span>Mastercard</span><span>PayPal</span><span>VISA</span><span>Apple Pay</span></div>
+ </div>
+ <div class="copy">Copyright © Latrand EOOD. Alle Rechte vorbehalten.</div>
+</div>
+</div>
+</body></html>
